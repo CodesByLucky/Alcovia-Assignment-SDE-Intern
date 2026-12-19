@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+.venv/
+venv/
+actions_log.jsonl
+actions_log.jsonl.lock
+.actions-*.tmp

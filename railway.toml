@@ -1,0 +1,4 @@
+[deploy]
+healthcheckPath = "/"
+healthcheckTimeout = 60
+numReplicas = 1
